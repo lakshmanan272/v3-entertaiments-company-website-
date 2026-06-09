@@ -1,0 +1,6 @@
+{
+  "name": "V3 Entertainments",
+  "description": "Premium 3D Holographic Advertising Displays in India",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
